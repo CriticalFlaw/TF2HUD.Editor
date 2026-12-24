@@ -69,7 +69,7 @@
 		<PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.3" Condition="'$(Configuration)' == 'Debug'" />
 		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
 		<PackageReference Include="DialogHost.Avalonia" Version="0.12.3" />
-		<PackageReference Include="log4net" Version="3.5.0" />
+		<PackageReference Include="log4net" Version="3.6.0" />
 		<PackageReference Include="MessageBox.Avalonia" Version="12.0.0" />
 		<PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.12" />
 		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.12" />
